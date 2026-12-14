@@ -5,7 +5,7 @@
 
 [公益社団法人日本文化財保護協会](https://www.n-bunkazaihogo.jp/)の[DX推進委員会](https://www.n-bunkazaihogo.jp/info/bunkazai-dx/854.html)による[文化財DXの取り組み](https://www.n-bunkazaihogo.jp/activities/bunkazai-dx/)の一環です。ここに掲載する共通目次は、ガイドライン策定に向けた検討案です。
 
-**[共通目次・5資料対照表（CSV）](./common-toc.csv)　｜　[230語の全体図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#all)　｜　[一次接続図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#term)　｜　[ワードクラウド](https://kotdijian.github.io/CulturalPropertyDXguidelines/#cloud)**
+**[共通目次・5資料対照表（CSV）](./common-toc.csv)　｜　[280語の全体図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#all)　｜　[一次接続図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#term)　｜　[ワードクラウド](https://kotdijian.github.io/CulturalPropertyDXguidelines/#cloud)**
 
 ## 比較対象と原資料
 
@@ -87,8 +87,12 @@ ADSのウェブ版は分冊ごとに更新されるため、邦訳版とは収�
 - **第1〜第3階層**の3列に共通目次を、続く5列に対応する原資料の見出しの日本語表記を収録しています。
 - **無印**は直接対応、**△**は関連する見出し、**—**は対応する見出しを特定できなかった箇所です。本文での言及の有無までは示しません。
 - **〔数字行〕**は比較作業用に作成した資料別目次シートの行番号です。原資料を探す際は併記した見出しを手掛かりにしてください。範囲表示では先頭の見出しを掲載しています。
-- **用語数**はその第3階層に分類した用語集の収録語数です。全項目の合計は230語です。
+- **用語数**はその第3階層に分類した用語集の収録語数です。全項目の合計は280語です。
 - CSVはUTF-8、全9列です。複数の見出しを含むセルには引用符で囲んだセル内改行があります。表計算ソフトやCSV対応の読み込み機能で開いてください。
+
+### 追加50語の出典
+
+[追加語彙と出典一覧（CSV）](./additional-sources.csv) に、一般的な文化遺産デジタルアーカイブの解説に必要な50語の定義、共通目次上の位置、出典とURLを収録しています。元の5資料群で掲載を確認した22語は該当箇所を併記しました。残る28語の出現スコアは0です。外部の指針・規格等はスコアに加算しません。HTMLの用語カードからも追加出典を開けます。
 
 ## 用語の可視化と操作方法
 
@@ -96,12 +100,12 @@ ADSのウェブ版は分冊ごとに更新されるため、邦訳版とは収�
 
 ### [ワードクラウド](https://kotdijian.github.io/CulturalPropertyDXguidelines/#cloud)
 
-- **文字の大きさ**は、その語の出典を確認した資料群の数（0〜5）を表します。同じ資料群で複数回登場しても1件です。下線は出典未確認、色は共通目次の第1階層を表します。
+- **文字の大きさ**は、その語の出典を確認した資料群の数（0〜5）を表します。同じ資料群で複数回登場しても1件です。下線は比較対象の5資料群で出典未確認、色は共通目次の第1階層を表します。
 - 日本語・英語、分類、出現スコアの下限を選べます。図中の語を選ぶと、その語を中心とした一次接続図が開きます。
 
-### [230語の全体ネットワーク図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#all)
+### [280語の全体ネットワーク図](https://kotdijian.github.io/CulturalPropertyDXguidelines/#all)
 
-- 230語を結ぶ**意味関係262件**と**定義内の言及93件**を表示します。色は第1階層、文字の大きさは直接つながる相手の語数を表します。
+- 280語を結ぶ**意味関係317件**と**定義内の言及108件**を表示します。色は第1階層、文字の大きさは直接つながる相手の語数を表します。
 - ホイールで拡大・縮小、ドラッグで移動します。画面上の「＋」「−」も使えます。日本語・英語・略語で検索し、候補から語を選ぶと、その位置を拡大します。
 - 語を選択すると直接の接続を強調し、図の下に定義と関係名を表示します。「一次接続図で開く」で個別の関係を詳しく読めます。「全体に戻る」で選択を解除します。
 
